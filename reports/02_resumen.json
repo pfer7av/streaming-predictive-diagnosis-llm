@@ -1,0 +1,28 @@
+{
+  "subconjunto": "N-CMAPSS_DS02-006.h5",
+  "R_max": 72.0,
+  "alpha": 0.1,
+  "cobertura_nominal": 0.9,
+  "n_caracteristicas": 74,
+  "unidades_entrenamiento": [
+    2,
+    5,
+    10,
+    16
+  ],
+  "unidades_calibracion": [
+    18,
+    20
+  ],
+  "n_train": 309,
+  "n_calib": 137,
+  "n_test": 202,
+  "FASE2_RMSE_ciclos": 10.790225947240376,
+  "FASE2_puntaje_asimetrico": 556.4208820492449,
+  "FASE3_correccion_conforme_Q": 1.3045984444725103,
+  "FASE3_PICP_calibrado": 0.8762376237623762,
+  "FASE3_PICP_sin_calibrar": 0.8267326732673267,
+  "FASE3_MPIW_calibrado": 57.33263924791353,
+  "FASE3_MPIW_sin_calibrar": 54.72344235896852,
+  "segundos_ejecucion": 19.6
+}

@@ -1,0 +1,65 @@
+{
+  "generador": "api",
+  "proveedor": "gemini",
+  "base_url": "https://generativelanguage.googleapis.com/v1beta/openai/",
+  "modelo": "gemini-3.1-flash-lite",
+  "temperatura": 0,
+  "rpm_maximo": 12,
+  "n_casos": 50,
+  "repeticiones": 3,
+  "betas": {
+    "c": 0.4,
+    "g": 0.4,
+    "r": 0.2
+  },
+  "modo": "hibrido",
+  "recuperacion": "hibrida",
+  "embeddings_modelo": "gemini-embedding-001",
+  "componente_c_preserva_incertidumbre": 1.0,
+  "componente_g_anclaje": 1.0,
+  "componente_r_estabilidad": 1.0,
+  "F_fidelidad": 1.0,
+  "latencia_diagnostico_media_s": 2.856,
+  "latencia_diagnostico_p95_s": 4.762,
+  "fraccion_dentro_de_5_min": 1.0,
+  "base_sin_regla": false,
+  "regla_forzada": true,
+  "fraccion_regla_en_contexto": 1.0,
+  "fragmentos_en_base": 15,
+  "avisos": 44,
+  "avisos_correctos": 44,
+  "eventos_disparados_criterio_declarado": 44,
+  "umbral_declarado": 30.0,
+  "umbral_efectivo": 32.829564368444736,
+  "casos_evaluados": 50,
+  "ciclos_evaluados": 202,
+  "componente_acierto": 0.32,
+  "componente_acierto_linea_base": 0.32,
+  "componente_estabilidad": 1.0,
+  "componente_no_concluyente": 0.18,
+  "componente_sin_respuesta": 0.0,
+  "componente_por_unidad": {
+    "11": {
+      "real": "turbina de alta presión",
+      "mayoria_llm": "turbina de alta presión",
+      "aciertos_llm": 16,
+      "casos": 16,
+      "linea_base": "turbina de alta presión"
+    },
+    "14": {
+      "real": "turbina de baja presión",
+      "mayoria_llm": "turbina de alta presión",
+      "aciertos_llm": 0,
+      "casos": 16,
+      "linea_base": "turbina de alta presión"
+    },
+    "15": {
+      "real": "turbina de baja presión",
+      "mayoria_llm": "no concluyente",
+      "aciertos_llm": 0,
+      "casos": 18,
+      "linea_base": "turbina de alta presión"
+    }
+  },
+  "componente_verdad": "componente dominante: mayor pérdida de eficiencia entre HPT y LPT (matriz T)"
+}

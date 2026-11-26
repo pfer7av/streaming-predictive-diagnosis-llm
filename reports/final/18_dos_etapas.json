@@ -1,0 +1,59 @@
+{
+  "por_unidad": [
+    {
+      "unidad": 2,
+      "modo": "HPT",
+      "RMSE_global": 10.409718668629981,
+      "RMSE_especialista": 10.291219200316077,
+      "unidades_especialista": 2,
+      "acierto_clasificador_modo": 0.4666666666666667
+    },
+    {
+      "unidad": 5,
+      "modo": "HPT",
+      "RMSE_global": 13.184283965225877,
+      "RMSE_especialista": 13.399167646353161,
+      "unidades_especialista": 2,
+      "acierto_clasificador_modo": 0.4943820224719101
+    },
+    {
+      "unidad": 10,
+      "modo": "HPT",
+      "RMSE_global": 11.119499099653998,
+      "RMSE_especialista": 11.831424013608249,
+      "unidades_especialista": 2,
+      "acierto_clasificador_modo": 0.4024390243902439
+    },
+    {
+      "unidad": 16,
+      "modo": "HPT y LPT",
+      "RMSE_global": 10.765614470268515,
+      "RMSE_especialista": 13.094252361589598,
+      "unidades_especialista": 2,
+      "acierto_clasificador_modo": 0.2857142857142857
+    },
+    {
+      "unidad": 18,
+      "modo": "HPT y LPT",
+      "RMSE_global": 9.823662530269278,
+      "RMSE_especialista": 14.00949247211803,
+      "unidades_especialista": 2,
+      "acierto_clasificador_modo": 0.28169014084507044
+    },
+    {
+      "unidad": 20,
+      "modo": "HPT y LPT",
+      "RMSE_global": 9.156110204918376,
+      "RMSE_especialista": 10.66615587401523,
+      "unidades_especialista": 2,
+      "acierto_clasificador_modo": 0.2727272727272727
+    }
+  ],
+  "RMSE_global_fuera_de_muestra": 10.817177706304477,
+  "RMSE_especialista_fuera_de_muestra": 12.29445461578738,
+  "RMSE_global_prueba": 9.651993897139501,
+  "RMSE_especialista_prueba": 10.783560074633927,
+  "acierto_clasificador_min": 0.2727272727272727,
+  "acierto_clasificador_max": 0.4943820224719101,
+  "nota": "características sin normalizar; el especialista recibe el modo correcto (cota optimista de la segunda etapa)"
+}

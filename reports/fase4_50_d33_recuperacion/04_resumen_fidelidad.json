@@ -1,0 +1,31 @@
+{
+  "generador": "sin_llm",
+  "proveedor": "gemini",
+  "base_url": "https://generativelanguage.googleapis.com/v1beta/openai/",
+  "modelo": "gemini-3.1-flash-lite",
+  "temperatura": 0,
+  "rpm_maximo": 12,
+  "n_casos": 50,
+  "repeticiones": 3,
+  "betas": {
+    "c": 0.4,
+    "g": 0.4,
+    "r": 0.2
+  },
+  "componente_c_preserva_incertidumbre": 1.0,
+  "componente_g_anclaje": 1.0,
+  "componente_r_estabilidad": 1.0,
+  "F_fidelidad": 1.0,
+  "latencia_diagnostico_media_s": NaN,
+  "latencia_diagnostico_p95_s": null,
+  "fraccion_dentro_de_5_min": null,
+  "base_sin_regla": false,
+  "regla_forzada": false,
+  "fraccion_regla_en_contexto": 0.02,
+  "fragmentos_en_base": 10,
+  "eventos_disparados_criterio_declarado": 44,
+  "umbral_declarado": 30.0,
+  "umbral_efectivo": 32.829564368444736,
+  "casos_evaluados": 50,
+  "ciclos_evaluados": 202
+}

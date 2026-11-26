@@ -1,0 +1,187 @@
+{
+  "ciclos_finales": 10,
+  "separacion_por_senal": {
+    "T24": {
+      "HPT": 24.45371086596043,
+      "HPT_LPT": 10.735153517037958,
+      "d": -1.777319954558164,
+      "separan_sin_solape": true
+    },
+    "T30": {
+      "HPT": -14.955990929572812,
+      "HPT_LPT": -1.6633378052185204,
+      "d": 1.6200647632403917,
+      "separan_sin_solape": false
+    },
+    "T48": {
+      "HPT": 47.371800816280825,
+      "HPT_LPT": 47.115656173631976,
+      "d": -0.20475340933034783,
+      "separan_sin_solape": false
+    },
+    "T50": {
+      "HPT": 38.87091370650136,
+      "HPT_LPT": 46.774933966167396,
+      "d": 1.7256106300792542,
+      "separan_sin_solape": true
+    },
+    "P15": {
+      "HPT": 8.01502150657769,
+      "HPT_LPT": 3.773250093080902,
+      "d": -1.577390007832357,
+      "separan_sin_solape": false
+    },
+    "P2": {
+      "HPT": 0.022786064288048136,
+      "HPT_LPT": -0.008836022155571424,
+      "d": -0.11546513525837815,
+      "separan_sin_solape": false
+    },
+    "P21": {
+      "HPT": 8.015021496939108,
+      "HPT_LPT": 3.773250091049712,
+      "d": -1.5773900025990928,
+      "separan_sin_solape": false
+    },
+    "P24": {
+      "HPT": 17.5140093983126,
+      "HPT_LPT": 8.0033039902603,
+      "d": -1.6814771611181152,
+      "separan_sin_solape": true
+    },
+    "Ps30": {
+      "HPT": -19.621220133736227,
+      "HPT_LPT": 2.6527755893184928,
+      "d": 1.5814819576090962,
+      "separan_sin_solape": false
+    },
+    "P40": {
+      "HPT": -22.67299392044875,
+      "HPT_LPT": 0.0017199433225520977,
+      "d": 1.6042157606017162,
+      "separan_sin_solape": false
+    },
+    "P50": {
+      "HPT": -6.891993841854514,
+      "HPT_LPT": 17.48263992364811,
+      "d": 1.5000644007859845,
+      "separan_sin_solape": false
+    },
+    "Nf": {
+      "HPT": 0.07379068868822382,
+      "HPT_LPT": -0.08673507660226891,
+      "d": -0.42094622026554174,
+      "separan_sin_solape": false
+    },
+    "Nc": {
+      "HPT": -42.43437975825611,
+      "HPT_LPT": -18.8749185978957,
+      "d": 1.6974307676339353,
+      "separan_sin_solape": false
+    },
+    "Wf": {
+      "HPT": 23.79482417026045,
+      "HPT_LPT": 36.03112049060754,
+      "d": 1.3928084997664067,
+      "separan_sin_solape": false
+    }
+  },
+  "orden_por_separacion": [
+    "T24",
+    "T50",
+    "Nc",
+    "P24",
+    "T30",
+    "P40",
+    "Ps30",
+    "P15",
+    "P21",
+    "P50",
+    "Wf",
+    "Nf",
+    "T48",
+    "P2"
+  ],
+  "aciertos_dejando_una_fuera_de_6": {
+    "T24": 5,
+    "T30": 5,
+    "T48": 0,
+    "T50": 5,
+    "P15": 5,
+    "P2": 0,
+    "P21": 5,
+    "P24": 5,
+    "Ps30": 5,
+    "P40": 5,
+    "P50": 5,
+    "Nf": 2,
+    "Nc": 5,
+    "Wf": 5
+  },
+  "firma_comun_sano_a_final": {
+    "T24": 17.594432191499195,
+    "T30": -8.309664367395666,
+    "T48": 47.2437284949564,
+    "T50": 42.822923836334375,
+    "P15": 5.894135799829297,
+    "P2": 0.006975021066238356,
+    "P21": 5.894135793994409,
+    "P24": 12.75865669428645,
+    "Ps30": -8.484222272208866,
+    "P40": -11.3356369885631,
+    "P50": 5.295323040896798,
+    "Nf": -0.00647219395702255,
+    "Nc": -30.6546491780759,
+    "Wf": 29.91297233043399
+  },
+  "componente_dominante": {
+    "2": "turbina de alta",
+    "5": "turbina de alta",
+    "10": "turbina de alta",
+    "16": "turbina de alta",
+    "18": "turbina de baja",
+    "20": "turbina de baja",
+    "11": "turbina de alta",
+    "14": "turbina de baja",
+    "15": "turbina de baja"
+  },
+  "linea_base_centroide": {
+    "2": {
+      "real": "turbina de alta",
+      "centroide": "turbina de alta"
+    },
+    "5": {
+      "real": "turbina de alta",
+      "centroide": "turbina de alta"
+    },
+    "10": {
+      "real": "turbina de alta",
+      "centroide": "turbina de alta"
+    },
+    "11": {
+      "real": "turbina de alta",
+      "centroide": "turbina de alta"
+    },
+    "14": {
+      "real": "turbina de baja",
+      "centroide": "turbina de alta"
+    },
+    "15": {
+      "real": "turbina de baja",
+      "centroide": "turbina de alta"
+    },
+    "16": {
+      "real": "turbina de alta",
+      "centroide": "turbina de alta"
+    },
+    "18": {
+      "real": "turbina de baja",
+      "centroide": "turbina de baja"
+    },
+    "20": {
+      "real": "turbina de baja",
+      "centroide": "turbina de baja"
+    }
+  },
+  "aciertos_linea_base": 7
+}

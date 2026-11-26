@@ -1,0 +1,12 @@
+{
+  "bus": "kafka",
+  "procesamiento": "spark-structured-streaming foreachBatch",
+  "almacenamiento": "delta",
+  "n_eventos": 707277,
+  "ciclos_reproducidos": 80,
+  "I1_reduccion_relativa_p95": 0.8273,
+  "mann_whitney_U": 3511319880.0,
+  "mann_whitney_p": 0.0,
+  "comparacion": "continuo__20261118T004520 vs lotes_P20s__20261118T004520",
+  "sello": "20261118T004520"
+}

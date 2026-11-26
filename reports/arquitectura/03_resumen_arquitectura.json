@@ -1,0 +1,28 @@
+{
+  "sello": "20261118T004520",
+  "I1": 0.8273,
+  "I2_min_por_rama": 1.0,
+  "I3": 0.9583,
+  "RMSE_por_rama": {
+    "continuo": 11.3846,
+    "lotes_P1s": 11.3846,
+    "lotes_P5s": 11.3846,
+    "lotes_P20s": 11.3846
+  },
+  "PICP_por_rama": {
+    "continuo": 0.8625,
+    "lotes_P1s": 0.8625,
+    "lotes_P5s": 0.8625,
+    "lotes_P20s": 0.8625
+  },
+  "delta_ms": 2021.74,
+  "M10_error_por_P": {
+    "1.0": -0.499,
+    "5.0": 0.109,
+    "20.0": 0.376
+  },
+  "ampliado_delta0_ms": 721.1,
+  "ampliado_kappa": 0.2944,
+  "cruce_5min_M10_s": 596.0,
+  "cruce_5min_ampliado_s": 376.7
+}

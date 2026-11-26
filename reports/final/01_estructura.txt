@@ -1,0 +1,77 @@
+Archivo: N-CMAPSS_DS02-006.h5
+Tamaño: 2.45 GB
+
+Claves presentes:
+  A_dev              (5263447, 4)
+  A_test             (1253743, 4)
+  A_var                      (4,)
+  T_dev             (5263447, 10)
+  T_test            (1253743, 10)
+  T_var                     (10,)
+  W_dev              (5263447, 4)
+  W_test             (1253743, 4)
+  W_var                      (4,)
+  X_s_dev           (5263447, 14)
+  X_s_test          (1253743, 14)
+  X_s_var                   (14,)
+  X_v_dev           (5263447, 14)
+  X_v_test          (1253743, 14)
+  X_v_var                   (14,)
+  Y_dev              (5263447, 1)
+  Y_test             (1253743, 1)
+
+W  (4 variables)
+    [ 0] alt
+    [ 1] Mach
+    [ 2] TRA
+    [ 3] T2
+
+X_s  (14 variables)
+    [ 0] T24
+    [ 1] T30
+    [ 2] T48
+    [ 3] T50
+    [ 4] P15
+    [ 5] P2
+    [ 6] P21
+    [ 7] P24
+    [ 8] Ps30
+    [ 9] P40
+    [10] P50
+    [11] Nf
+    [12] Nc
+    [13] Wf
+
+X_v  (14 variables)
+    [ 0] T40
+    [ 1] P30
+    [ 2] P45
+    [ 3] W21
+    [ 4] W22
+    [ 5] W25
+    [ 6] W31
+    [ 7] W32
+    [ 8] W48
+    [ 9] W50
+    [10] SmFan
+    [11] SmLPC
+    [12] SmHPC
+    [13] phi
+
+T  (10 variables)
+    [ 0] fan_eff_mod
+    [ 1] fan_flow_mod
+    [ 2] LPC_eff_mod
+    [ 3] LPC_flow_mod
+    [ 4] HPC_eff_mod
+    [ 5] HPC_flow_mod
+    [ 6] HPT_eff_mod
+    [ 7] HPT_flow_mod
+    [ 8] LPT_eff_mod
+    [ 9] LPT_flow_mod
+
+A  (4 variables)
+    [ 0] unit
+    [ 1] cycle
+    [ 2] Fc
+    [ 3] hs

@@ -1,0 +1,10 @@
+{
+  "bus": "memory",
+  "n_eventos": 707277,
+  "tasa_objetivo_ev_s": 6000.0,
+  "ciclos_reproducidos": 80,
+  "I1_reduccion_relativa_p95": 0.8932,
+  "mann_whitney_U": 10745039862.0,
+  "mann_whitney_p": 0.0,
+  "comparacion": "continuo vs lotes_P20s"
+}

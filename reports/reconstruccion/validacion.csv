@@ -1,0 +1,16 @@
+fase,cifra,original,reconstruida,nivel,veredicto
+4,04_diagnosticos_recalculado.csv,—,—,exacta,OK
+4,F_fidelidad,0.9333,0.9333,exacta,OK
+4,F_fidelidad_anterior,0.7667,0.7667,exacta,OK
+4,componente_c_preserva_incertidumbre,0.8333333333333334,0.8333333333333334,exacta,OK
+4,componente_c_anterior,0.4166666666666667,0.4166666666666667,exacta,OK
+2,n_caracteristicas,74,74,exacta,OK
+2,n_train,309,309,exacta,OK
+2,n_calib,137,137,exacta,OK
+2,n_test,202,202,exacta,OK
+2-3,FASE2_RMSE_ciclos (rango por orden de columnas 10.451–11.496),10.7902,11.0283,aproximada,OK
+2-3,FASE3_PICP_calibrado (rango por orden de columnas 0.856–0.921),0.8762,0.8911,aproximada,OK
+1,error de M10 con P = 1 s,4.5%,1.4%,estructural,OK
+1,error de M10 con P = 5 s,6.3%,1.6%,estructural,OK
+1,error de M10 con P = 20 s,3.4%,1.9%,estructural,OK
+1,δ = latencia media continua (ms),960.97,1.53,estructural,OK

@@ -1,0 +1,14 @@
+{
+  "eventos": 1253743,
+  "lotes": 209,
+  "eventos_por_lote": 6000,
+  "ciclos_comparados": 202,
+  "ciclos_referencia": 202,
+  "max_dif_pronostico": 7.105427357601002e-15,
+  "max_dif_limite_inferior": 7.105427357601002e-15,
+  "max_dif_limite_superior": 7.105427357601002e-15,
+  "ms_por_lote_media": 26.040746062186486,
+  "ms_por_lote_p95": 30.18243979995532,
+  "us_por_evento": 4.341014009248287,
+  "normalizado": true
+}

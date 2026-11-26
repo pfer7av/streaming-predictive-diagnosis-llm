@@ -1,0 +1,93 @@
+{
+  "umbral": 30.0,
+  "variantes": [
+    {
+      "variante": "CQR (primera variante)",
+      "PICP": 0.8910891089108911,
+      "MPIW": 61.08579674268061,
+      "PICP_0_10": 0.5151515151515151,
+      "PICP_por_clase": {
+        "1": 0.868421052631579,
+        "2": 0.9402985074626866,
+        "3": 0.864406779661017
+      },
+      "avisos": 0,
+      "avisos_con_RUL_bajo_umbral": 0,
+      "ciclos_con_RUL_bajo_umbral": 90,
+      "unidades_avisadas": 0,
+      "unidades": 3,
+      "RUL_real_en_primer_aviso": {
+        "11": null,
+        "14": null,
+        "15": null
+      },
+      "anticipacion_media_ciclos": null
+    },
+    {
+      "variante": "Residuo, cuatro unidades (segunda variante)",
+      "PICP": 0.8960396039603961,
+      "MPIW": 33.96432222159007,
+      "PICP_0_10": 0.8787878787878788,
+      "PICP_por_clase": {
+        "1": 0.7894736842105263,
+        "2": 0.9552238805970149,
+        "3": 0.9661016949152542
+      },
+      "avisos": 24,
+      "avisos_con_RUL_bajo_umbral": 24,
+      "ciclos_con_RUL_bajo_umbral": 90,
+      "unidades_avisadas": 3,
+      "unidades": 3,
+      "RUL_real_en_primer_aviso": {
+        "11": 13.0,
+        "14": 7.0,
+        "15": 11.0
+      },
+      "anticipacion_media_ciclos": 10.333333333333334
+    },
+    {
+      "variante": "CV+ por unidad (tercera variante)",
+      "PICP": 0.9603960396039604,
+      "MPIW": 36.55001204661578,
+      "PICP_0_10": 1.0,
+      "PICP_por_clase": {
+        "1": 0.9078947368421053,
+        "2": 0.9850746268656716,
+        "3": 1.0
+      },
+      "avisos": 23,
+      "avisos_con_RUL_bajo_umbral": 23,
+      "ciclos_con_RUL_bajo_umbral": 90,
+      "unidades_avisadas": 3,
+      "unidades": 3,
+      "RUL_real_en_primer_aviso": {
+        "11": 8.0,
+        "14": 9.0,
+        "15": 11.0
+      },
+      "anticipacion_media_ciclos": 9.333333333333334
+    },
+    {
+      "variante": "CV+ con normalización al estado sano (adoptada)",
+      "PICP": 0.9306930693069307,
+      "MPIW": 25.290567276674334,
+      "PICP_0_10": 1.0,
+      "PICP_por_clase": {
+        "1": 0.8552631578947368,
+        "2": 1.0,
+        "3": 0.9491525423728814
+      },
+      "avisos": 44,
+      "avisos_con_RUL_bajo_umbral": 44,
+      "ciclos_con_RUL_bajo_umbral": 90,
+      "unidades_avisadas": 3,
+      "unidades": 3,
+      "RUL_real_en_primer_aviso": {
+        "11": 13.0,
+        "14": 14.0,
+        "15": 15.0
+      },
+      "anticipacion_media_ciclos": 14.0
+    }
+  ]
+}

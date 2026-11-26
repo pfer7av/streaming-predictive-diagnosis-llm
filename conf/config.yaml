@@ -1,0 +1,41 @@
+# Rutas y parámetros del proyecto.
+# Ajusta data_dir según dónde corras: WSL2 usa /mnt/c/..., Windows usa C:\...
+
+paths:
+  data_dir: /mnt/c/Users/ferna/OneDrive/Documentos/Tesis/data_set
+  reports_dir: reports
+
+subsets:
+  # Comparación de precisión contra la literatura
+  accuracy: N-CMAPSS_DS02-006.h5
+  # Experimento de flota — aún sin caracterizar, ver cerebro/40_PENDIENTES.md
+  fleet: N-CMAPSS_DS08a-009.h5
+
+# Parámetros de diseño.
+design:
+  sampling_rate_hz: 1
+  window_length: 50
+  window_stride: 1
+  r_max: 72           # decisión D-08: mayor RUL al inicio de degradación observada
+  r_max_sensibilidad: [40, 72]
+  alpha: 0.10
+  calibration_ratio: 0.20
+  semilla: 42         # obligatoria: sin ella la corrida no es reproducible
+
+# Capa de diagnóstico. Estos valores son parte del resultado: F depende del modelo.
+diagnostico:
+  modelo: gemini-3.1-flash-lite
+  embeddings_modelo: gemini-embedding-001   # índice vectorial de la base de conocimiento (D-35)
+  recuperacion_k: 4
+  repeticiones: 3
+  rpm_maximo: 12
+  umbral_alerta_ciclos: 30
+  betas_fidelidad:    # c: preserva incertidumbre · g: anclaje · r: estabilidad
+    c: 0.40
+    g: 0.40
+    r: 0.20
+
+# Índice integrado
+indice:
+  pesos: [0.30, 0.20, 0.25, 0.25]
+  meta: 0.80

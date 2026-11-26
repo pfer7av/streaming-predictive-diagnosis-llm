@@ -1,0 +1,25 @@
+variante,tramo,n,PICP,MPIW
+CQR (primera variante),0–10,33,0.5151515151515151,65.35593460441713
+CQR (primera variante),10–20,30,0.9,59.825570986280475
+CQR (primera variante),20–30,30,1.0,60.57776002961397
+CQR (primera variante),30–45,45,1.0,59.85914010902791
+CQR (primera variante),45–60,43,1.0,60.35254591813568
+CQR (primera variante),60–72,21,0.8571428571428571,61.031637629180665
+"Residuo, cuatro unidades (segunda variante)",0–10,33,0.8787878787878788,28.139935348650226
+"Residuo, cuatro unidades (segunda variante)",10–20,30,0.9,34.67799728229521
+"Residuo, cuatro unidades (segunda variante)",20–30,30,0.9,35.42289215918369
+"Residuo, cuatro unidades (segunda variante)",30–45,45,0.9555555555555556,35.22583683253742
+"Residuo, cuatro unidades (segunda variante)",45–60,43,0.9534883720930233,35.1035310542537
+"Residuo, cuatro unidades (segunda variante)",60–72,21,0.6666666666666666,34.97781172448939
+CV+ por unidad (tercera variante),0–10,33,1.0,28.54369221643174
+CV+ por unidad (tercera variante),10–20,30,1.0,37.13575047312382
+CV+ por unidad (tercera variante),20–30,30,0.9333333333333333,38.39361101339453
+CV+ por unidad (tercera variante),30–45,45,1.0,38.302810238952084
+CV+ por unidad (tercera variante),45–60,43,0.9534883720930233,38.61089881169532
+CV+ por unidad (tercera variante),60–72,21,0.8095238095238095,37.684982667754625
+CV+ con normalización al estado sano (adoptada),0–10,33,1.0,19.542517980612555
+CV+ con normalización al estado sano (adoptada),10–20,30,1.0,26.270431428131754
+CV+ con normalización al estado sano (adoptada),20–30,30,1.0,26.197016269172575
+CV+ con normalización al estado sano (adoptada),30–45,45,0.9333333333333333,26.580059589456418
+CV+ con normalización al estado sano (adoptada),45–60,43,1.0,26.543774713865613
+CV+ con normalización al estado sano (adoptada),60–72,21,0.47619047619047616,26.299193875576737

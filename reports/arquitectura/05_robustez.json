@@ -1,0 +1,43 @@
+{
+  "referencia": "continuo__20261118T004520",
+  "falla": {
+    "corrida": "falla_continuo__20261118T180131",
+    "emitidos": 707277,
+    "latencias_filas": 707277,
+    "latencias_unicos": 707277,
+    "bronze_filas": 707277,
+    "bronze_unicos": 707277,
+    "duplicados": 0,
+    "perdidos": 0,
+    "lat_p95_ms": 46853.2018661499,
+    "lat_max_ms": 52743.15118789673,
+    "interrupcion_s": 27.676695108413696,
+    "lat_max_tras_falla_ms": 52743.15118789673,
+    "ciclos_comparados": 80,
+    "max_dif_pred": 0.0,
+    "max_dif_intervalo": 0.0,
+    "RMSE": 11.384611923285915,
+    "RMSE_ref": 11.384611923285915
+  },
+  "cambio": {
+    "corrida": "cambio_continuo__20261118T180131",
+    "emitidos": 707277,
+    "latencias_filas": 707277,
+    "latencias_unicos": 707277,
+    "bronze_filas": 707277,
+    "bronze_unicos": 707277,
+    "duplicados": 0,
+    "perdidos": 0,
+    "lat_p95_ms": 4284.25931930542,
+    "lat_max_ms": 6271.153688430786,
+    "versiones_publicadas": {
+      "2": 129,
+      "1": 34
+    },
+    "demora_cambio_s": 2.782621145248413,
+    "hueco_max_alrededor_s": 3.497788190841675,
+    "hueco_mediano_s": 1.2693300247192383,
+    "hueco_max_total_s": 3.497788190841675,
+    "p95_10s_tras_cambio_ms": 4961.457014083862
+  }
+}

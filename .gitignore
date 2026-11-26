@@ -1,0 +1,43 @@
+# ----------------------------------------------------------------- secretos: nunca entran
+.env
+arquitectura/.env
+*.key
+
+# ----------------------------------------------------------------- datos: nunca entran
+data/*
+!data/.gitkeep
+*.h5
+*.hdf5
+*.parquet
+*.zip
+
+# ----------------------------------------------------------------- modelos y artefactos regenerables
+models/
+*.joblib
+*.pkl
+mlruns/
+spark-warehouse/
+delta/
+_checkpoints/
+
+# ----------------------------------------------------------------- salidas pesadas (se regeneran con los scripts)
+reports/**/*.png
+reports/**/*.pdf
+!reports/.gitkeep
+
+# ----------------------------------------------------------------- python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+
+# ----------------------------------------------------------------- sistema y editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+

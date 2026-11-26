@@ -1,0 +1,19 @@
+simbolo,grupo,descripcion,unidad,minimo,media,maximo
+alt,Condición de vuelo,Altitud,ft,10001.0,21363.786570745982,35033.0
+Mach,Condición de vuelo,Número de Mach,—,0.258047997951508,0.6175633100478766,0.749258995056152
+TRA,Condición de vuelo,Ángulo de la palanca de empuje,%,23.554519653320302,67.97217089628822,87.6263275146484
+T2,Condición de vuelo,Temperatura total a la entrada del ventilador,°R,421.377893192244,476.3985654312458,511.10709817895895
+T24,Sensor físico,Temperatura total a la salida del compresor de baja presión,°R,484.19717075666495,560.1856141170491,616.796557222057
+T30,Sensor físico,Temperatura total a la salida del compresor de alta presión,°R,1068.82265906399,1320.9718743144263,1487.2748640560098
+T48,Sensor físico,Temperatura total a la salida de la turbina de alta presión,°R,944.500507167682,1643.787233393851,1912.81617804444
+T50,Sensor físico,Temperatura total a la salida de la turbina de baja presión,°R,690.194761749064,1108.3838051816704,1284.41006195793
+P15,Sensor físico,Presión total en el conducto de derivación,psia,5.917595653051009,10.999415433325003,16.918858649452602
+P2,Sensor físico,Presión total a la entrada del ventilador,psia,4.3731745570994,8.390684078838094,12.2930572244056
+P21,Sensor físico,Presión total a la salida del ventilador,psia,6.00771132289443,11.166919221649733,17.1765062430991
+P24,Sensor físico,Presión total a la salida del compresor de baja presión,psia,6.9144239391906215,13.801733372004684,21.9849655189758
+Ps30,Sensor físico,Presión estática a la salida del compresor de alta presión,psia,80.3307563333677,210.91062811704663,372.48446029497
+P40,Sensor físico,Presión total a la salida del combustor,psia,82.093094754055,214.5230314573552,378.155880903871
+P50,Sensor físico,Presión total a la salida de la turbina de baja presión,psia,4.12915302242214,8.185566620258044,13.2100404744911
+Nf,Sensor físico,Velocidad física del eje del ventilador,rpm,1469.74226945651,2011.349564403759,2263.47705648014
+Nc,Sensor físico,Velocidad física del eje del núcleo,rpm,7366.10815549222,8209.695613911295,8745.18710820823
+Wf,Sensor físico,Flujo de combustible,lbm/s,0.327984183135641,2.2797999299926888,4.53943632867981
